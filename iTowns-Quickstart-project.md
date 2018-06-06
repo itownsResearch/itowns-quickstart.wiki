@@ -1,5 +1,3 @@
-# iTowns Quickstart project
-
 At the end of this tutorial you will have created a single repository on github with 3 branches (`master`, `itowns` and `gh-pages`), each of which will be simmultaneously checked out on your file system : 
 ```
 your-project-name
