@@ -54,14 +54,14 @@ git remote add quickstart $QUICKSTART
 git remote add itowns $ITOWNS
 ```
 
-## 8. Setup the `master` branch in `$PROJECT/master`
+## 4. Setup the `master` branch in `$PROJECT/master`
 Pull the `BRANCH_QUICKSTART` branch of the `quickstart` repository to the local `master` branch and push it to your repository (`origin`).
 ```
 git pull quickstart $BRANCH_QUICKSTART:master
 git push -u origin master
 ```
 
-## 8. Setup the `itowns` branch in `$PROJECT/itowns`
+## 5. Setup the `itowns` branch in `$PROJECT/itowns`
 Fetch the`BRANCH_ITOWNS` branch of the `itowns` project to a local `itowns` branch and push it to your repository (`origin`).
 ```
 git fetch itowns $BRANCH_ITOWNS:itowns
