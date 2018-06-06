@@ -2,8 +2,8 @@
 #!/bin/bash
 set -e # exit on error
 
-USER="mbredif"
-PROJECT="itowns-quickstart-test"
+USER="your-github-user-name"
+PROJECT="your-itowns-project-name"
 QUICKSTART="https://github.com/itownsResearch/itowns-quickstart.git"
 ITOWNS="https://github.com/itownsResearch/itowns.git"
 ORIGIN="https://$USER@github.com/$USER/$PROJECT.git"
