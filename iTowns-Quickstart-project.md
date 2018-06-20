@@ -126,3 +126,38 @@ You can now:
 - Go to your demo website, live on github : [https://$USER.github.io/$PROJECT](https://$USER.github.io/$PROJECT), including the itowns doc : [https://$USER.github.io/$PROJECT/doc/itowns](https://$USER.github.io/$PROJECT/doc/itowns)
 - Modify the sources in your `master` branch/folder, if you type `npm run start` from there, you will be able to see your web site localy from [https://localhost:8080](https://localhost:8080) (port may vary, checkout the npm output).
 - Modify the itowns sources, with live reloading of its examples using the same `npm run start` trick. Once your satisfied, you can `npm run build` to have the `itowns` changes reflected into your `master` branch/folder.
+
+
+## 11. keeping gh-pages up to date with master
+To keep the live demo website synchronized with the code in `master`, the steps in Part 9 will essentially be repeated.
+Or, we can make a script from them (`publish.sh` for example), and run it from the project directory: 
+
+```
+your-project-name
+ └─ master # a clone of the master branch of the QUICKSTART repository
+ └─ itowns # a clone of the master branch of the ITOWNS repository
+ └─ gh-pages # live demo of master, should be kept synchronized to reflect latest commit
+ └─ publish.sh
+```
+
+with `publish.sh` looking like : 
+
+```sh
+#!/bin/bash
+set -e # exit on error
+
+PROJECT="your-project-name"
+
+echo " # Publish the gh-pages"
+cd master && COMMIT=`git rev-parse HEAD`
+# remove all current files but .gitignore
+cd ../gh-pages && git rm -qrf . && git checkout HEAD -- .gitignore
+# copy non-dev files from master to gh-pages directory
+cp -r ../master/* .
+mkdir doc && cp -r ../itowns/out doc/itowns
+# commit and push all files
+git add --all && git commit -m "Publish from master ($COMMIT)" && git push origin gh-pages
+
+echo " # All done, you can run locally with : cd $PROJECT/master && npm run server"
+echo " # or open a browser to : https://$USER.github.io/$PROJECT"
+```
