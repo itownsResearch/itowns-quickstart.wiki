@@ -1,6 +1,6 @@
 At the end of this tutorial you will have created a single repository on github with 3 branches (`master`, `itowns` and `gh-pages`), each of which will be simultaneously checked out on your file system. 
 
-The rationale behind this, is to keep separated somewhat cleverly the itowns  library code source from your project code source on your local computer so there isn't too much hassle, but in the same time, having an all-containing repository on GitHub.
+The rationale behind this, is to keep separated, somehow cleverly, the itowns library code source from the project code source on the local git repository (your computer) so there isn't too much hassle, but in the same time, having an all-containing repository on GitHub.
 
 ```
 your-project-name
@@ -135,8 +135,8 @@ You can now:
 
 
 ## 11. Keeping `gh-pages` up-to-date with `master`
-To keep the live demo website synchronized with the code in `master`, the steps in Part 9 will essentially be repeated.
-Or, we can make a script from them (`publish.sh` for example), and run it from the project directory : 
+To keep the live demo website synchronized with the code in `master`, the steps in Part 9 will have to be repeated.
+We can make a script from them (`publish.sh` for example), and run it from the project directory : 
 
 ```
 your-project-name
