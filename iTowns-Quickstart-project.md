@@ -128,9 +128,9 @@ You can now:
 - Modify the itowns sources, with live reloading of its examples using the same `npm run start` trick. Once your satisfied, you can `npm run build` to have the `itowns` changes reflected into your `master` branch/folder.
 
 
-## 11. keeping gh-pages up to date with master
+## 11. Keeping `gh-pages` up-to-date with `master`
 To keep the live demo website synchronized with the code in `master`, the steps in Part 9 will essentially be repeated.
-Or, we can make a script from them (`publish.sh` for example), and run it from the project directory: 
+Or, we can make a script from them (`publish.sh` for example), and run it from the project directory : 
 
 ```
 your-project-name
@@ -147,6 +147,7 @@ with `publish.sh` looking like :
 set -e # exit on error
 
 PROJECT="your-project-name"
+USER="your-github-username"
 
 echo " # Publish the gh-pages"
 cd master && COMMIT=`git rev-parse HEAD`
