@@ -1,6 +1,6 @@
 At the end of this tutorial you will have created a single repository on github with 3 branches (`master`, `itowns` and `gh-pages`), each of which will be simultaneously checked out on your file system. 
 
-The rationale behind this, is to keep separated, somehow cleverly, the itowns library code source from the project code source on the local git repository (your computer) so there isn't too much hassle, but in the same time, having an all-containing repository on GitHub.
+The rationale behind this, is to keep separated, somehow cleverly, the itowns library source code from the project source code on the local git repository (your computer) so there isn't too much hassle, but in the same time, having an all-containing repository on GitHub.
 
 ```
 your-project-name
