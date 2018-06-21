@@ -13,7 +13,21 @@ The `gh-pages` will have all the static files of the `master` branch, as well as
 
 The nice thing is that, given a `myproject` repository on GitHub, the branch named `gh-pages` will be automatically hosted as a website reachable at [https://user.github.io/myproject](https://myaccount.github.io/myproject) : you have a demo website upfront, and can start coding right away !
 
-For the impatient, you can use this [script](quickstart-script)
+For the impatient, you can use this [script](https://raw.githubusercontent.com/itownsResearch/itowns-quickstart/master/scripts/create_project.sh)
+
+Just `wget` it where you want, e.g : 
+``` sh
+myAwesomeShell:~/projects$ wget https://raw.githubusercontent.com/itownsResearch/itowns-quickstart/master/scripts/create_project.sh
+```
+Then modify `USER` and `PROJECT` variables adequately, and run the script. It will create the following directory tree : 
+```
+your-project-name
+ └─ master # a clone of the master branch of the QUICKSTART repository
+ └─ itowns # a clone of the master branch of the ITOWNS repository
+ └─ gh-pages # live demo of master, should be kept synchronized to reflect latest commit
+ └─ publish.sh
+```
+Running the `publish.sh` script will keep the changes in `master` synced with `gh-pages`.
 
 ## 0. Requirements
 This tutorial relies on a bash shell and a working install of git and npm (and curl if you want to create the repository using the command line rather than by browsing [GitHub](https://github.com/new)).
