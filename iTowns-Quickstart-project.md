@@ -171,7 +171,7 @@ gh-pages-deploy: ^ Would you like to deploy to github using these commands? (Y/N
 ```
 and type your password when asked.
 
-## 10. Congratulations !
+## 9. Congratulations !
 You can now:
 - Go to your demo website, live on github : [https://$USER.github.io/$PROJECT](https://$USER.github.io/$PROJECT), including the itowns doc : [https://$USER.github.io/$PROJECT/doc/itowns](https://$USER.github.io/$PROJECT/doc/itowns)
 - Modify the sources in your `master` branch/folder, if you type `npm run start` from there, you will be able to see your web site localy from [https://localhost:8080](https://localhost:8080) (port may vary, checkout the npm output).
