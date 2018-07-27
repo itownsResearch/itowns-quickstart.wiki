@@ -20,7 +20,7 @@ gh-pages-deploy: ^ Would you like to deploy to github using these commands? (Y/N
 ```
 and type your password when asked.
 
-Then, given a `your-project-name` repository on GitHub, the branch named `gh-pages` will be automatically hosted as a website reachable at [https://user.github.io/myproject](https://myaccount.github.io/your-project-name) : you have a demo website upfront, and can start coding right away !
+Then, given a `your-project-name` repository for the user `user` on GitHub, the branch named `gh-pages` will be automatically hosted as a website reachable at [https://user.github.io/your-project-name]() : you have a demo website upfront, and can start coding right away !
 
 **Beware that you must first push your changes on the GitHub repository (with `git push origin master`) before you deploy, because the deploy script will change the current `gh-pages` branch content to be a copy of origin/master.**
 
